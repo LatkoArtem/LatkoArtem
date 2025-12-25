@@ -62,6 +62,160 @@
   <img src="https://github.com/user-attachments/assets/840fa6b0-c13f-4177-a8c7-0c312221a35e" alt="chromadb" width="45" height="45"/>
   <img src="https://github.com/user-attachments/assets/88d50385-f878-4680-ad2a-338f8b1865e7" alt="hugging_face" width="45" height="45"/>
 </p>
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" />
+      <br>VS Code
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+      <br>Python
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="48" height="48" alt="C" />
+      <br>C
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+      <br>CSS3
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" />
+      <br>Git
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+      <br>HTML5
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+      <br>JavaScript
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="48" height="48" alt="Java" />
+      <br>Java
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" width="48" height="48" alt="Kaggle" />
+      <br>Kaggle
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width="48" height="48" alt="Jupyter" />
+      <br>Jupyter
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/968573a6-2a08-428d-b044-cf397c2bf89d" width="48" height="48" alt="PyTorch" />
+      <br>PyTorch
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original-wordmark.svg" width="48" height="48" alt="NumPy" />
+      <br>NumPy
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" width="48" height="48" alt="Pandas" />
+      <br>Pandas
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="React" />
+      <br>React
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scala/scala-original-wordmark.svg" width="48" height="48" alt="Scala" />
+      <br>Scala
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="48" height="48" alt="R" />
+      <br>R
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" width="48" height="48" alt="RStudio" />
+      <br>RStudio
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sourcetree/sourcetree-original.svg" width="48" height="48" alt="Sourcetree" />
+      <br>Sourcetree
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/053c6e9b-9364-4fda-aeee-ad8519acfca3" width="48" height="48" alt="SQL" />
+      <br>SQL
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL" />
+      <br>MySQL
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/1d4222ab-e3bb-44f4-bfa1-60178067fcea" width="48" height="48" alt="Excel" />
+      <br>Excel
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/889fd118-3647-4c47-b4a7-09a5558705e9" width="48" height="48" alt="Tableau" />
+      <br>Tableau
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/16daf499-c930-47a3-b4c0-b8035b8df9a7" width="48" height="48" alt="Looker" />
+      <br>Looker
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/9aaa705c-77b7-45c2-8903-e3050d326f43" width="48" height="48" alt="Matplotlib" />
+      <br>Matplotlib
+    </td>
+    <td align="center" width="96">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/SCIPY_2.svg/768px-SCIPY_2.svg.png" width="48" height="48" alt="SciPy" />
+      <br>SciPy
+    </td>
+    <td align="center" width="96">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/390px-Scikit_learn_logo_small.svg.png" width="48" height="48" alt="Scikit-learn" />
+      <br>Scikit-learn
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/eca8feec-3842-4f0e-86aa-3563aaf35cd0" width="48" height="48" alt="YOLO" />
+      <br>YOLO
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/b14dfc8a-6269-4744-9e0f-5f88c07c018e" width="48" height="48" alt="EasyOCR" />
+      <br>EasyOCR
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/2f0e0118-e0c3-4da4-83df-8db7f26bdb5e" width="48" height="48" alt="OpenCV" />
+      <br>OpenCV
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/06f33431-607e-48f6-82d1-a72ae77853ee" width="48" height="48" alt="FastAPI" />
+      <br>FastAPI
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/822681ce-e196-47e0-8b76-f338d9bc93fe" width="48" height="48" alt="Flask" />
+      <br>Flask
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/a85fe671-1b44-43a8-9a4b-6c80962c2b8d" width="48" height="48" alt="Azure OpenAI" />
+      <br>Azure OpenAI
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/bcec1a5a-26b6-48b3-b029-9a4c13b976c0" width="48" height="48" alt="Groq" />
+      <br>Groq
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/8a062f46-27b1-47f1-98b9-8ec6573ffa6d" width="48" height="48" alt="LangChain" />
+      <br>LangChain
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/840fa6b0-c13f-4177-a8c7-0c312221a35e" width="48" height="48" alt="ChromaDB" />
+      <br>ChromaDB
+    </td>
+    <td align="center" width="96">
+      <img src="https://github.com/user-attachments/assets/88d50385-f878-4680-ad2a-338f8b1865e7" width="48" height="48" alt="Hugging Face" />
+      <br>Hugging Face
+    </td>
+  </tr>
+</table>
 
 ## Projects
 
