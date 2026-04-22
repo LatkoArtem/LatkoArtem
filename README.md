@@ -22,46 +22,6 @@
 
 💡 I am constantly improving my skills in Python, data analysis, and statistical modeling. My goal is to apply the knowledge I have gained to solve real-world problems, as well as develop in the field of Data Science. I am eager to learn and participate in projects that allow me to work with real-world data sets, and I am always open to new opportunities for growth.<p align="left">
 <h2> 🚀 Some Tools I Have Used and Learned</h2><p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="python" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="c" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="css3" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="html5" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" alt="java" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" alt="kaggle" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" alt="jupiter" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/968573a6-2a08-428d-b044-cf397c2bf89d" alt="pytorch" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original-wordmark.svg" alt="numpy" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" alt="pandas" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="react" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scala/scala-original-wordmark.svg" alt="scala" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" alt="r" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" alt="rstudio" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sourcetree/sourcetree-original.svg" alt="sourcetree" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/053c6e9b-9364-4fda-aeee-ad8519acfca3" alt="sql" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/13c12f54-7cab-425c-9a00-53165d7891fa" alt="postgesql" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/144d56ee-156b-487c-8eb3-53aa9067c597" alt="sqlite" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/0e87c85b-ad6f-41ce-a4b7-eece7ffe5966" alt="bigquery" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/1d4222ab-e3bb-44f4-bfa1-60178067fcea" alt="googleexel" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/889fd118-3647-4c47-b4a7-09a5558705e9" alt="tableau" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/16daf499-c930-47a3-b4c0-b8035b8df9a7" alt="lookerstudio" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/9aaa705c-77b7-45c2-8903-e3050d326f43" alt="matplotlib" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/aeab7435-14e2-4207-8dde-2034116e901c" alt="scipy" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/a637b5e1-2c1d-447b-b080-1b9596f27376" alt="scikit-learn" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/eca8feec-3842-4f0e-86aa-3563aaf35cd0" alt="ultralytics_yolo" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/b14dfc8a-6269-4744-9e0f-5f88c07c018e" alt="easy_ocr" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/2f0e0118-e0c3-4da4-83df-8db7f26bdb5e" alt="open_cv" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/06f33431-607e-48f6-82d1-a72ae77853ee" alt="fastapi" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/822681ce-e196-47e0-8b76-f338d9bc93fe" alt="flask" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/a85fe671-1b44-43a8-9a4b-6c80962c2b8d" alt="azure_openai" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/bcec1a5a-26b6-48b3-b029-9a4c13b976c0" alt="groq" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/8a062f46-27b1-47f1-98b9-8ec6573ffa6d" alt="langchain" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/840fa6b0-c13f-4177-a8c7-0c312221a35e" alt="chromadb" width="45" height="45"/>
-  <img src="https://github.com/user-attachments/assets/88d50385-f878-4680-ad2a-338f8b1865e7" alt="hugging_face" width="45" height="45"/>
-</p>
 <table>
   <tr>
     <td align="center" width="96">
