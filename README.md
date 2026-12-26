@@ -11,7 +11,7 @@ I study Applied Mathematics in Data Science at KPI, Igor Sikorsky Kyiv Polytechn
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/LatkoArtem/MyMusicMind_project"><img src="assets/cards/mymusicmind.webp" alt="MyMusicMind: a pulsar with its magnetic field" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/MyMusicMind_project">MyMusic<wbr>Mind</a></b><br><sub>Reads a Spotify library and shows how albums sound and which tracks belong together</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/LatkoArtem/MyMusicMind_project"><img src="assets/cards/mymusicmind.webp" alt="MyMusicMind: a pulsar with its magnetic field" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/MyMusicMind_project">MyMusic&#8203;Mind</a></b><br><sub>Reads a Spotify library and shows how albums sound and which tracks belong together</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/LatkoArtem/History-RAG-Chatbot"><img src="assets/cards/history-rag.webp" alt="History RAG: a gravitational lens" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/History-RAG-Chatbot">History RAG</a></b><br><sub>Answers questions about a history text and shows every passage it read</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/LatkoArtem/Chinese-ANPR-YOLOv8"><img src="assets/cards/chinese-anpr.webp" alt="Chinese ANPR: the Moon with a detection frame on it" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/Chinese-ANPR-YOLOv8">Chinese ANPR</a></b><br><sub>Finds and reads licence plates in video</sub></td>
 </tr>
@@ -23,7 +23,7 @@ I study Applied Mathematics in Data Science at KPI, Igor Sikorsky Kyiv Polytechn
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/LatkoArtem/SLM-Translator"><img src="assets/cards/slm-translator.webp" alt="SLM Translator: a binary star" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/SLM-Translator">SLM Translator</a></b><br><sub>An 84M-parameter Transformer for English and Ukrainian, written from scratch</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/LatkoArtem/Car-price-prediction"><img src="assets/cards/used-car-prices.webp" alt="Used Car Prices: a car" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/Car-price-prediction">Used Car Prices</a></b><br><sub>Predicts the price of a used car from its listing</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/LatkoArtem/multitask-bone-fracture-ai"><img src="assets/cards/fracdetect-ai.webp" alt="FracDetect AI: a bone with a fracture" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/multitask-bone-fracture-ai">FracDetect AI</a></b><br><sub>Classifies bone X-rays and outlines fractures. Coursework</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/LatkoArtem/multitask-bone-fracture-ai"><img src="assets/cards/fracdetect-ai.webp" alt="FracDetect AI: a bone with a fracture" width="100%"></a><br><b><a href="https://github.com/LatkoArtem/multitask-bone-fracture-ai">Frac&#8203;Detect AI</a></b><br><sub>Classifies bone X-rays and outlines fractures. Coursework</sub></td>
 </tr>
 </table>
 
